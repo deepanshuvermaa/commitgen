@@ -1,0 +1,17 @@
+{
+  "name": "commitgen",
+  "version": "1.0.0",
+  "description": "Generate conventional commit messages from staged git diffs using AI",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "commitgen": "./index.js"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "inquirer": "^9.2.12",
+    "openai": "^4.28.0"
+  },
+  "keywords": ["git", "commit", "conventional-commits", "ai", "cli"],
+  "license": "MIT"
+}
